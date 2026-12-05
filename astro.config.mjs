@@ -2,8 +2,8 @@ import { defineConfig } from "astro/config";
 import starlight from "@astrojs/starlight";
 
 export default defineConfig({
-  site: process.env.SITE_URL || "https://shakib5560.github.io",
-  base: process.env.BASE_PATH || "/NestAPI",
+  site: process.env.SITE_URL || "https://nestapi-org.github.io",
+  base: process.env.BASE_PATH || "/",
   integrations: [
     starlight({
       title: "NestAPI",
